@@ -1,6 +1,6 @@
 {
   "snapshot_version": "v0.1",
-  "generated_at_utc": "2026-12-30T12:16:29.600726+00:00",
+  "generated_at_utc": "2026-12-30T13:30:54.890114+00:00",
   "start_date": "2025-09-26",
   "end_date": "2026-12-30",
   "portfolio_source": "config/tickers_core.json",
@@ -76,7 +76,7 @@
       "rel_qqq_1d_pct": -2.6519,
       "rel_smh_1d_pct": -1.4967,
       "rel_igv_1d_pct": -3.6657,
-      "snapshot_generated_at_utc": "2026-12-30T12:16:29.600726+00:00",
+      "snapshot_generated_at_utc": "2026-12-30T13:30:54.890114+00:00",
       "snapshot_start_date": "2025-09-26",
       "snapshot_end_date": "2026-12-30",
       "snapshot_data_source": "polygon_aggregates"
@@ -131,7 +131,7 @@
       "rel_qqq_1d_pct": -4.7328,
       "rel_smh_1d_pct": -3.5776,
       "rel_igv_1d_pct": -5.7466,
-      "snapshot_generated_at_utc": "2026-12-30T12:16:29.600726+00:00",
+      "snapshot_generated_at_utc": "2026-12-30T13:30:54.890114+00:00",
       "snapshot_start_date": "2025-09-26",
       "snapshot_end_date": "2026-12-30",
       "snapshot_data_source": "polygon_aggregates"
@@ -186,7 +186,7 @@
       "rel_qqq_1d_pct": -3.3353,
       "rel_smh_1d_pct": -2.1801,
       "rel_igv_1d_pct": -4.3491,
-      "snapshot_generated_at_utc": "2026-12-30T12:16:29.600726+00:00",
+      "snapshot_generated_at_utc": "2026-12-30T13:30:54.890114+00:00",
       "snapshot_start_date": "2025-09-26",
       "snapshot_end_date": "2026-12-30",
       "snapshot_data_source": "polygon_aggregates"
@@ -241,7 +241,7 @@
       "rel_qqq_1d_pct": -1.3315,
       "rel_smh_1d_pct": -0.1763,
       "rel_igv_1d_pct": -2.3453,
-      "snapshot_generated_at_utc": "2026-12-30T12:16:29.600726+00:00",
+      "snapshot_generated_at_utc": "2026-12-30T13:30:54.890114+00:00",
       "snapshot_start_date": "2025-09-26",
       "snapshot_end_date": "2026-12-30",
       "snapshot_data_source": "polygon_aggregates"
@@ -296,7 +296,7 @@
       "rel_qqq_1d_pct": -0.9374,
       "rel_smh_1d_pct": 0.2178,
       "rel_igv_1d_pct": -1.9512,
-      "snapshot_generated_at_utc": "2026-12-30T12:16:29.600726+00:00",
+      "snapshot_generated_at_utc": "2026-12-30T13:30:54.890114+00:00",
       "snapshot_start_date": "2025-09-26",
       "snapshot_end_date": "2026-12-30",
       "snapshot_data_source": "polygon_aggregates"
@@ -351,7 +351,7 @@
       "rel_qqq_1d_pct": 1.949,
       "rel_smh_1d_pct": 3.1042,
       "rel_igv_1d_pct": 0.9352,
-      "snapshot_generated_at_utc": "2026-12-30T12:16:29.600726+00:00",
+      "snapshot_generated_at_utc": "2026-12-30T13:30:54.890114+00:00",
       "snapshot_start_date": "2025-09-26",
       "snapshot_end_date": "2026-12-30",
       "snapshot_data_source": "polygon_aggregates"
@@ -406,7 +406,7 @@
       "rel_qqq_1d_pct": -3.4999,
       "rel_smh_1d_pct": -2.3447,
       "rel_igv_1d_pct": -4.5137,
-      "snapshot_generated_at_utc": "2026-12-30T12:16:29.600726+00:00",
+      "snapshot_generated_at_utc": "2026-12-30T13:30:54.890114+00:00",
       "snapshot_start_date": "2025-09-26",
       "snapshot_end_date": "2026-12-30",
       "snapshot_data_source": "polygon_aggregates"
@@ -461,7 +461,7 @@
       "rel_qqq_1d_pct": 2.0669,
       "rel_smh_1d_pct": 3.2221,
       "rel_igv_1d_pct": 1.0531,
-      "snapshot_generated_at_utc": "2026-12-30T12:16:29.600726+00:00",
+      "snapshot_generated_at_utc": "2026-12-30T13:30:54.890114+00:00",
       "snapshot_start_date": "2025-09-26",
       "snapshot_end_date": "2026-12-30",
       "snapshot_data_source": "polygon_aggregates"
@@ -516,7 +516,7 @@
       "rel_qqq_1d_pct": -1.9199,
       "rel_smh_1d_pct": -0.7647,
       "rel_igv_1d_pct": -2.9337,
-      "snapshot_generated_at_utc": "2026-12-30T12:16:29.600726+00:00",
+      "snapshot_generated_at_utc": "2026-12-30T13:30:54.890114+00:00",
       "snapshot_start_date": "2025-09-26",
       "snapshot_end_date": "2026-12-30",
       "snapshot_data_source": "polygon_aggregates"
@@ -571,7 +571,7 @@
       "rel_qqq_1d_pct": -0.2839,
       "rel_smh_1d_pct": 0.8713,
       "rel_igv_1d_pct": -1.2977,
-      "snapshot_generated_at_utc": "2026-12-30T12:16:29.600726+00:00",
+      "snapshot_generated_at_utc": "2026-12-30T13:30:54.890114+00:00",
       "snapshot_start_date": "2025-09-26",
       "snapshot_end_date": "2026-12-30",
       "snapshot_data_source": "polygon_aggregates"
@@ -626,7 +626,7 @@
       "rel_qqq_1d_pct": -0.2512,
       "rel_smh_1d_pct": 0.904,
       "rel_igv_1d_pct": -1.265,
-      "snapshot_generated_at_utc": "2026-12-30T12:16:29.600726+00:00",
+      "snapshot_generated_at_utc": "2026-12-30T13:30:54.890114+00:00",
       "snapshot_start_date": "2025-09-26",
       "snapshot_end_date": "2026-12-30",
       "snapshot_data_source": "polygon_aggregates"
@@ -681,7 +681,7 @@
       "rel_qqq_1d_pct": -1.0068,
       "rel_smh_1d_pct": 0.1484,
       "rel_igv_1d_pct": -2.0206,
-      "snapshot_generated_at_utc": "2026-12-30T12:16:29.600726+00:00",
+      "snapshot_generated_at_utc": "2026-12-30T13:30:54.890114+00:00",
       "snapshot_start_date": "2025-09-26",
       "snapshot_end_date": "2026-12-30",
       "snapshot_data_source": "polygon_aggregates"
@@ -691,7 +691,7 @@
       "group": "macro",
       "data_quality": "failed",
       "error": "Failed to fetch I:TNX after 3 attempts: 403 Client Error: Forbidden for url: https://api.polygon.io/v2/aggs/ticker/I%3ATNX/range/1/day/2025-09-26/2026-12-30?adjusted=true&sort=asc&limit=5000&apiKey=GoBXKFghKu8adOlQHDOi7p9f5RSxSV9i",
-      "snapshot_generated_at_utc": "2026-12-30T12:16:29.600726+00:00",
+      "snapshot_generated_at_utc": "2026-12-30T13:30:54.890114+00:00",
       "snapshot_start_date": "2025-09-26",
       "snapshot_end_date": "2026-12-30",
       "snapshot_data_source": "polygon_aggregates"
@@ -701,7 +701,7 @@
       "group": "macro",
       "data_quality": "failed",
       "error": "Failed to fetch I:VIX after 3 attempts: 403 Client Error: Forbidden for url: https://api.polygon.io/v2/aggs/ticker/I%3AVIX/range/1/day/2025-09-26/2026-12-30?adjusted=true&sort=asc&limit=5000&apiKey=GoBXKFghKu8adOlQHDOi7p9f5RSxSV9i",
-      "snapshot_generated_at_utc": "2026-12-30T12:16:29.600726+00:00",
+      "snapshot_generated_at_utc": "2026-12-30T13:30:54.890114+00:00",
       "snapshot_start_date": "2025-09-26",
       "snapshot_end_date": "2026-12-30",
       "snapshot_data_source": "polygon_aggregates"
@@ -756,7 +756,7 @@
       "rel_qqq_1d_pct": 1.0138,
       "rel_smh_1d_pct": 2.169,
       "rel_igv_1d_pct": 0.0,
-      "snapshot_generated_at_utc": "2026-12-30T12:16:29.600726+00:00",
+      "snapshot_generated_at_utc": "2026-12-30T13:30:54.890114+00:00",
       "snapshot_start_date": "2025-09-26",
       "snapshot_end_date": "2026-12-30",
       "snapshot_data_source": "polygon_aggregates"
@@ -811,7 +811,7 @@
       "rel_qqq_1d_pct": -0.4613,
       "rel_smh_1d_pct": 0.6939,
       "rel_igv_1d_pct": -1.4751,
-      "snapshot_generated_at_utc": "2026-12-30T12:16:29.600726+00:00",
+      "snapshot_generated_at_utc": "2026-12-30T13:30:54.890114+00:00",
       "snapshot_start_date": "2025-09-26",
       "snapshot_end_date": "2026-12-30",
       "snapshot_data_source": "polygon_aggregates"
@@ -866,7 +866,7 @@
       "rel_qqq_1d_pct": -0.8324,
       "rel_smh_1d_pct": 0.3228,
       "rel_igv_1d_pct": -1.8462,
-      "snapshot_generated_at_utc": "2026-12-30T12:16:29.600726+00:00",
+      "snapshot_generated_at_utc": "2026-12-30T13:30:54.890114+00:00",
       "snapshot_start_date": "2025-09-26",
       "snapshot_end_date": "2026-12-30",
       "snapshot_data_source": "polygon_aggregates"
@@ -921,7 +921,7 @@
       "rel_qqq_1d_pct": -3.962,
       "rel_smh_1d_pct": -2.8068,
       "rel_igv_1d_pct": -4.9758,
-      "snapshot_generated_at_utc": "2026-12-30T12:16:29.600726+00:00",
+      "snapshot_generated_at_utc": "2026-12-30T13:30:54.890114+00:00",
       "snapshot_start_date": "2025-09-26",
       "snapshot_end_date": "2026-12-30",
       "snapshot_data_source": "polygon_aggregates"
@@ -976,7 +976,7 @@
       "rel_qqq_1d_pct": -0.6446,
       "rel_smh_1d_pct": 0.5106,
       "rel_igv_1d_pct": -1.6584,
-      "snapshot_generated_at_utc": "2026-12-30T12:16:29.600726+00:00",
+      "snapshot_generated_at_utc": "2026-12-30T13:30:54.890114+00:00",
       "snapshot_start_date": "2025-09-26",
       "snapshot_end_date": "2026-12-30",
       "snapshot_data_source": "polygon_aggregates"
@@ -1031,7 +1031,7 @@
       "rel_qqq_1d_pct": 1.4088,
       "rel_smh_1d_pct": 2.564,
       "rel_igv_1d_pct": 0.395,
-      "snapshot_generated_at_utc": "2026-12-30T12:16:29.600726+00:00",
+      "snapshot_generated_at_utc": "2026-12-30T13:30:54.890114+00:00",
       "snapshot_start_date": "2025-09-26",
       "snapshot_end_date": "2026-12-30",
       "snapshot_data_source": "polygon_aggregates"
@@ -1086,7 +1086,7 @@
       "rel_qqq_1d_pct": 0.5925,
       "rel_smh_1d_pct": 1.7477,
       "rel_igv_1d_pct": -0.4213,
-      "snapshot_generated_at_utc": "2026-12-30T12:16:29.600726+00:00",
+      "snapshot_generated_at_utc": "2026-12-30T13:30:54.890114+00:00",
       "snapshot_start_date": "2025-09-26",
       "snapshot_end_date": "2026-12-30",
       "snapshot_data_source": "polygon_aggregates"
@@ -1141,7 +1141,7 @@
       "rel_qqq_1d_pct": 0.0,
       "rel_smh_1d_pct": 1.1552,
       "rel_igv_1d_pct": -1.0138,
-      "snapshot_generated_at_utc": "2026-12-30T12:16:29.600726+00:00",
+      "snapshot_generated_at_utc": "2026-12-30T13:30:54.890114+00:00",
       "snapshot_start_date": "2025-09-26",
       "snapshot_end_date": "2026-12-30",
       "snapshot_data_source": "polygon_aggregates"
@@ -1196,7 +1196,7 @@
       "rel_qqq_1d_pct": -1.1552,
       "rel_smh_1d_pct": 0.0,
       "rel_igv_1d_pct": -2.169,
-      "snapshot_generated_at_utc": "2026-12-30T12:16:29.600726+00:00",
+      "snapshot_generated_at_utc": "2026-12-30T13:30:54.890114+00:00",
       "snapshot_start_date": "2025-09-26",
       "snapshot_end_date": "2026-12-30",
       "snapshot_data_source": "polygon_aggregates"
@@ -1251,7 +1251,7 @@
       "rel_qqq_1d_pct": -0.7635,
       "rel_smh_1d_pct": 0.3917,
       "rel_igv_1d_pct": -1.7773,
-      "snapshot_generated_at_utc": "2026-12-30T12:16:29.600726+00:00",
+      "snapshot_generated_at_utc": "2026-12-30T13:30:54.890114+00:00",
       "snapshot_start_date": "2025-09-26",
       "snapshot_end_date": "2026-12-30",
       "snapshot_data_source": "polygon_aggregates"
@@ -1306,7 +1306,7 @@
       "rel_qqq_1d_pct": 1.0153,
       "rel_smh_1d_pct": 2.1705,
       "rel_igv_1d_pct": 0.0015,
-      "snapshot_generated_at_utc": "2026-12-30T12:16:29.600726+00:00",
+      "snapshot_generated_at_utc": "2026-12-30T13:30:54.890114+00:00",
       "snapshot_start_date": "2025-09-26",
       "snapshot_end_date": "2026-12-30",
       "snapshot_data_source": "polygon_aggregates"
@@ -1361,7 +1361,7 @@
       "rel_qqq_1d_pct": 0.6014,
       "rel_smh_1d_pct": 1.7566,
       "rel_igv_1d_pct": -0.4124,
-      "snapshot_generated_at_utc": "2026-12-30T12:16:29.600726+00:00",
+      "snapshot_generated_at_utc": "2026-12-30T13:30:54.890114+00:00",
       "snapshot_start_date": "2025-09-26",
       "snapshot_end_date": "2026-12-30",
       "snapshot_data_source": "polygon_aggregates"
@@ -1416,7 +1416,7 @@
       "rel_qqq_1d_pct": 0.1699,
       "rel_smh_1d_pct": 1.3251,
       "rel_igv_1d_pct": -0.8439,
-      "snapshot_generated_at_utc": "2026-12-30T12:16:29.600726+00:00",
+      "snapshot_generated_at_utc": "2026-12-30T13:30:54.890114+00:00",
       "snapshot_start_date": "2025-09-26",
       "snapshot_end_date": "2026-12-30",
       "snapshot_data_source": "polygon_aggregates"
@@ -1471,7 +1471,7 @@
       "rel_qqq_1d_pct": -0.9811,
       "rel_smh_1d_pct": 0.1741,
       "rel_igv_1d_pct": -1.9949,
-      "snapshot_generated_at_utc": "2026-12-30T12:16:29.600726+00:00",
+      "snapshot_generated_at_utc": "2026-12-30T13:30:54.890114+00:00",
       "snapshot_start_date": "2025-09-26",
       "snapshot_end_date": "2026-12-30",
       "snapshot_data_source": "polygon_aggregates"
@@ -1526,7 +1526,7 @@
       "rel_qqq_1d_pct": -1.6197,
       "rel_smh_1d_pct": -0.4645,
       "rel_igv_1d_pct": -2.6335,
-      "snapshot_generated_at_utc": "2026-12-30T12:16:29.600726+00:00",
+      "snapshot_generated_at_utc": "2026-12-30T13:30:54.890114+00:00",
       "snapshot_start_date": "2025-09-26",
       "snapshot_end_date": "2026-12-30",
       "snapshot_data_source": "polygon_aggregates"
@@ -1581,7 +1581,7 @@
       "rel_qqq_1d_pct": -0.2154,
       "rel_smh_1d_pct": 0.9398,
       "rel_igv_1d_pct": -1.2292,
-      "snapshot_generated_at_utc": "2026-12-30T12:16:29.600726+00:00",
+      "snapshot_generated_at_utc": "2026-12-30T13:30:54.890114+00:00",
       "snapshot_start_date": "2025-09-26",
       "snapshot_end_date": "2026-12-30",
       "snapshot_data_source": "polygon_aggregates"
@@ -1636,7 +1636,7 @@
       "rel_qqq_1d_pct": -1.5353,
       "rel_smh_1d_pct": -0.3801,
       "rel_igv_1d_pct": -2.5491,
-      "snapshot_generated_at_utc": "2026-12-30T12:16:29.600726+00:00",
+      "snapshot_generated_at_utc": "2026-12-30T13:30:54.890114+00:00",
       "snapshot_start_date": "2025-09-26",
       "snapshot_end_date": "2026-12-30",
       "snapshot_data_source": "polygon_aggregates"
